@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "eeg-hygiene"
+version = "0.1.0"
+description = "EEG Dataset Hygiene and Leakage Detection Tool for CHB-MIT and Siena"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [
+    { name = "Asset Bissenbayev", email = "aset.bsb@gmail.com" }
+]
+
+dependencies = [
+    "numpy",
+    "pandas",
+]
+
+[project.urls]
+Homepage = "https://github.com/asetbsb/eeg-hygiene"
+
+[project.scripts]
+eeg-hygiene = "eeg_hygiene.cli:main"
